@@ -1,0 +1,51 @@
+{
+    "kind": "collectionType",
+    "collectionName": "skills",
+    "info": {
+        "singularName": "skill",
+        "pluralName": "skills",
+        "displayName": "Skill",
+        "description": "Professional skills with proficiency levels and categories"
+    },
+    "options": {
+        "draftAndPublish": false
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "name": {
+            "type": "string",
+            "required": true
+        },
+        "level": {
+            "type": "enumeration",
+            "enum": [
+                "beginner",
+                "intermediate",
+                "advanced",
+                "expert"
+            ],
+            "required": true
+        },
+        "category": {
+            "type": "enumeration",
+            "enum": [
+                "frontend",
+                "backend",
+                "devops",
+                "design",
+                "other"
+            ]
+        },
+        "icon": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "order": {
+            "type": "integer",
+            "default": 0
+        }
+    }
+}

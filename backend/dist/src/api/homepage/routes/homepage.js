@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const strapi_1 = require("@strapi/strapi");
+exports.default = strapi_1.factories.createCoreRouter('api::homepage.homepage', {
+    config: {
+        find: {
+            middlewares: ['api::homepage.default-populate'],
+        },
+        findOne: {
+            middlewares: ['api::homepage.default-populate'],
+        },
+    },
+});

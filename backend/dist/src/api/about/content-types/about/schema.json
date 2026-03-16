@@ -1,0 +1,47 @@
+{
+    "kind": "singleType",
+    "collectionName": "abouts",
+    "info": {
+        "singularName": "about",
+        "pluralName": "abouts",
+        "displayName": "About",
+        "description": "The about page with bio, avatar, and social links"
+    },
+    "options": {
+        "draftAndPublish": false
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "bio": {
+            "type": "richtext"
+        },
+        "avatar": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "images"
+            ]
+        },
+        "resumeFile": {
+            "type": "media",
+            "multiple": false,
+            "allowedTypes": [
+                "files"
+            ]
+        },
+        "socialLinks": {
+            "type": "component",
+            "component": "shared.social-link",
+            "repeatable": true
+        },
+        "seo": {
+            "type": "component",
+            "component": "shared.seo",
+            "repeatable": false
+        }
+    }
+}

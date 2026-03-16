@@ -1,0 +1,15 @@
+{
+    "collectionName": "components_portfolio_technology_tags",
+    "info": {
+        "displayName": "Technology tag",
+        "icon": "code",
+        "description": "A technology or tool tag for projects"
+    },
+    "options": {},
+    "attributes": {
+        "name": {
+            "type": "string",
+            "required": true
+        }
+    }
+}

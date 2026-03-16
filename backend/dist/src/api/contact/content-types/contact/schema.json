@@ -1,0 +1,43 @@
+{
+    "kind": "singleType",
+    "collectionName": "contacts",
+    "info": {
+        "singularName": "contact",
+        "pluralName": "contacts",
+        "displayName": "Contact",
+        "description": "The contact page with email, phone, address, and social links"
+    },
+    "options": {
+        "draftAndPublish": false
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "title": {
+            "type": "string",
+            "required": true
+        },
+        "description": {
+            "type": "text"
+        },
+        "email": {
+            "type": "email",
+            "required": true
+        },
+        "phone": {
+            "type": "string"
+        },
+        "address": {
+            "type": "text"
+        },
+        "socialLinks": {
+            "type": "component",
+            "component": "shared.social-link",
+            "repeatable": true
+        },
+        "seo": {
+            "type": "component",
+            "component": "shared.seo",
+            "repeatable": false
+        }
+    }
+}
